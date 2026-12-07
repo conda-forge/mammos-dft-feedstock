@@ -1,5 +1,5 @@
 {% set name = "mammos-dft" %}
-{% set version = "0.5.0" %}
+{% set version = "0.6.0" %}
 {% set python_min = "3.11" %}
 
 package:
@@ -7,8 +7,8 @@ package:
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/mammos_dft-{{ version }}.tar.gz
-  sha256: 1355695567ddd83885ad4794c3738e40fe6bd295b92b3f73f2622f384acdc44c
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/mammos_dft-{{ version }}.tar.gz
+  sha256: 40883733365679728a029227c7196212de369e7224e9e7761ede445148d1433d
 
 build:
   noarch: python
