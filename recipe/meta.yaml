@@ -1,6 +1,5 @@
 {% set name = "mammos-dft" %}
 {% set version = "0.6.0" %}
-{% set python_min = "3.11" %}
 
 package:
   name: {{ name|lower }}
@@ -23,10 +22,9 @@ requirements:
   run:
     - python >={{ python_min }}
     - ase
-    - mammos-entity >=0.8.0
+    - mammos-entity >=0.14.0
     - mammos-units
     - pandas
-    - pydantic
     - rich
 
 test:
@@ -40,9 +38,7 @@ test:
 
 about:
   home: https://mammos-project.github.io
-  summary: Density functional theory (DFT) methods package for ab-initio calculations.
-  description: |
-    Density functional theory (DFT) package for ab-initio calculations.
+  summary: Database of DFT-computed magnetic properties of selected materials.
   license: MIT
   license_file: LICENSE
   dev_url: https://github.com/mammos-project/mammos-dft
@@ -53,3 +49,4 @@ extra:
     - andrea-petrocchi
     - lang-m
     - fangohr
+    - adamsmp92
