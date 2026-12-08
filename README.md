@@ -7,14 +7,11 @@ Home: https://mammos-project.github.io
 
 Package license: MIT
 
-Summary: Density functional theory (DFT) methods package for ab-initio calculations.
+Summary: Database of DFT-computed magnetic properties of selected materials.
 
 Development: https://github.com/mammos-project/mammos-dft
 
 Documentation: https://mammos-project.github.io/mammos
-
-Density functional theory (DFT) package for ab-initio calculations.
-
 
 Current build status
 ====================
@@ -194,6 +191,7 @@ In order to produce a uniquely identifiable distribution:
 Feedstock Maintainers
 =====================
 
+* [@adamsmp92](https://github.com/adamsmp92/)
 * [@andrea-petrocchi](https://github.com/andrea-petrocchi/)
 * [@fangohr](https://github.com/fangohr/)
 * [@lang-m](https://github.com/lang-m/)
